@@ -1,7 +1,7 @@
 {
-  "versionCode": 406,
-  "versionName": "4.0.6",
+  "versionCode": 407,
+  "versionName": "4.0.7",
   "url": "https://github.com/saberawid09-oss/saber-tts/releases/latest/download/app-release.apk",
-  "sha256": "cd4a667d25c999b5418d8ebdfc8589ba431731e610536fd2b6bd3538363d46a8",
-  "notes": "إصلاح تعطل الإقلاع على كل إصدارات Android: حماية Application.onCreate وتجنّب ثيمات AppCompat، إعادة توليد dex مع --lib لمطابقة API14، تحديث أصوات الأدوار والعينات."
+  "sha256": "197812994c1d4aa8c65a857154ef2ae07f713760b40e7e3db466128d65d89191",
+  "notes": "إصلاح جذري لتعطل الإقلاع (استعادة صنفي PicoTtsEngine/RussianVoiceEngine المفقودين من dex)، إلغاء appComponentFactory، إصلاح عمل المحرك بأصواته المدمجة بدل المحرك السابق، عبارة ترحيبية صوتية بصوت ماجد عند كل فتح، إظهار رقم الإصدار، عينة لكل صوت واكتشاف أصوات كل المحركات حسب اللغة."
 }
