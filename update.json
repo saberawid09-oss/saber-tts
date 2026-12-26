@@ -1,7 +1,7 @@
 {
-  "versionCode": 405,
-  "versionName": "4.0.5",
+  "versionCode": 406,
+  "versionName": "4.0.6",
   "url": "https://github.com/saberawid09-oss/saber-tts/releases/latest/download/app-release.apk",
-  "sha256": "0783faa9b55d01f1adc90880b43c1b9cb0e5e78cc4f51b0a35b1b4eb489cf553",
-  "notes": "إصلاح التعطل، اختيار أصوات حسب الدور (عربي/إنجليزي/أرقام/وقت/هاتف/روابط/بريد/إشعارات/إيموجي/ترقيم) مع عينة صوت، اكتشاف محركات/أصوات الهاتف، حذف أصوات pico الروبوتية."
+  "sha256": "cd4a667d25c999b5418d8ebdfc8589ba431731e610536fd2b6bd3538363d46a8",
+  "notes": "إصلاح تعطل الإقلاع على كل إصدارات Android: حماية Application.onCreate وتجنّب ثيمات AppCompat، إعادة توليد dex مع --lib لمطابقة API14، تحديث أصوات الأدوار والعينات."
 }
