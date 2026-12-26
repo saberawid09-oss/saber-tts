@@ -1,7 +1,7 @@
 {
-  "versionCode": 401,
-  "versionName": "4.0.1",
+  "versionCode": 402,
+  "versionName": "4.0.2",
   "url": "https://github.com/saberawid09-oss/saber-tts/releases/latest/download/app-release.apk",
-  "sha256": "a8e9d2e80cb2a870aa1e4bb128bbdceab808fded653743b1bf3157d19fd68768",
-  "notes": "إصلاح مشكلة تثبيت التطبيق (محاذاة resources.arsc وضبط targetSdk 34)، مع الحفاظ على جميع الميزات."
+  "sha256": "e2cdc5436b351ac9a0dae563dca421b6d414a11417c45ca5541d0d87f2dc5946",
+  "notes": "إصلاح مشكلة عدم التثبيت (محاذاة resources.arsc/المكتبات، targetSdk 34، توقيع v1-v3)، تغيير الاسم إلى Saber TTS، وإضافة تجاوز تحسين البطارية يدوياً/تلقائياً."
 }
