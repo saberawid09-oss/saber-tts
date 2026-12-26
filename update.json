@@ -1,7 +1,7 @@
 {
-  "versionCode": 403,
-  "versionName": "4.0.3",
+  "versionCode": 404,
+  "versionName": "4.0.4",
   "url": "https://github.com/saberawid09-oss/saber-tts/releases/latest/download/app-release.apk",
-  "sha256": "196a217f074136673ed1b3713d47137d911d5d6a21d688aa250049b0c3badc3d",
-  "notes": "إصلاح تعطل الفتح (حماية من انهيار الواجهة)، إضافة زر/نافذة تعيين Saber TTS كمحرك افتراضي عبر إعدادات النظام، وتحسينات التثبيت."
+  "sha256": "d6f90df65fb554be9a5671714b6328e92ca01de258d36786a2762e7943483c81",
+  "notes": "إصلاح تعطل الفتح: استخدام ثيم نظام آمن، حماية قراءة الإعدادات/الصلاحيات/قائمة الأصوات، وزر تعيين المحرك الافتراضي."
 }
