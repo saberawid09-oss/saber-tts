@@ -1,7 +1,7 @@
 {
-  "versionCode": 407,
-  "versionName": "4.0.7",
+  "versionCode": 408,
+  "versionName": "4.0.8",
   "url": "https://github.com/saberawid09-oss/saber-tts/releases/latest/download/app-release.apk",
-  "sha256": "197812994c1d4aa8c65a857154ef2ae07f713760b40e7e3db466128d65d89191",
-  "notes": "إصلاح جذري لتعطل الإقلاع (استعادة صنفي PicoTtsEngine/RussianVoiceEngine المفقودين من dex)، إلغاء appComponentFactory، إصلاح عمل المحرك بأصواته المدمجة بدل المحرك السابق، عبارة ترحيبية صوتية بصوت ماجد عند كل فتح، إظهار رقم الإصدار، عينة لكل صوت واكتشاف أصوات كل المحركات حسب اللغة."
+  "sha256": "cfe5a7ea92d810dbb915a0f08f9ea23f3b2c5027a8894edc66dcc348d51fac86",
+  "notes": "تشخيص وإصلاح تعطل الإقلاع ورفض المحرك: تغليف TtsService.onCreate بـ try/catch، مهلة زمنية لانتظار تهيئة المحرك n() لمنع تعليق ربط المحرك، وتسجيل مسار التشغيل والاستثناءات إلى /sdcard/Download/saber_diag.log لتحديد سبب التعطل بدقة."
 }
